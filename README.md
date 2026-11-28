@@ -45,7 +45,7 @@ OV7670 camera + a **1-bit CNN** in hand-written Verilog. No CPU, no GPU, no mult
 
 ### [Bit-exact Canny edge detector](https://github.com/Rajmali-22/fpga-canny-bitexact)
 
-<a href="https://github.com/Rajmali-22/fpga-canny-bitexact"><img src="assets/canny-city.png" alt="Aerial city photo and its FPGA Canny edge map" width="100%"></a>
+<a href="https://github.com/Rajmali-22/fpga-canny-bitexact"><img src="assets/canny-loop.png" alt="Aerial photo of a hairpin road loop with cars, and its FPGA Canny edge map" width="100%"></a>
 
 All five Canny stages in Verilog, including the **iterative hysteresis** step that most FPGA versions skip or approximate. Large images are streamed through in tiles over UART.
 
