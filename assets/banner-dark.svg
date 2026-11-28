@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#111c34"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="260" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <g stroke="#22d3ee" stroke-opacity=".25" stroke-width="2" fill="none">
+      <path d="M968 54v-22l-28 -18V0"/><path d="M968 206v22l-28 18V260"/><path d="M1086 88h22l18 -28H1200"/><path d="M934 88h-20l-16 -28h-24"/><path d="M989 54v-22l-14 -18V0"/><path d="M989 206v22l-14 18V260"/><path d="M1086 109h22l18 -14H1200"/><path d="M934 109h-20l-16 -14h-24"/><path d="M1010 54v-22l0 -18V0"/><path d="M1010 206v22l0 18V260"/><path d="M1086 130h22l18 0H1200"/><path d="M934 130h-20l-16 0h-24"/><path d="M1030 54v-22l14 -18V0"/><path d="M1030 206v22l14 18V260"/><path d="M1086 150h22l18 14H1200"/><path d="M934 150h-20l-16 14h-24"/><path d="M1051 54v-22l28 -18V0"/><path d="M1051 206v22l28 18V260"/><path d="M1086 171h22l18 28H1200"/><path d="M934 171h-20l-16 28h-24"/>
+    </g>
+    <polyline points="64,234 86,234 86,244 108,244 108,234 152,234 152,244 196,244 196,234 262,234 262,244 284,244 284,234 306,234 306,244 350,244 350,234 394,234 394,244 416,244 416,234 438,234 438,244 460,244 460,234 504,234 504,244 548,244 548,234 614,234 614,244 636,244 636,234 658,234 658,244 702,244 702,234 724,234" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="963" y="54" width="10" height="14" fill="#8fa0c0"/><rect x="963" y="192" width="10" height="14" fill="#8fa0c0"/><rect x="934" y="83" width="14" height="10" fill="#8fa0c0"/><rect x="1072" y="83" width="14" height="10" fill="#8fa0c0"/><rect x="984" y="54" width="10" height="14" fill="#8fa0c0"/><rect x="984" y="192" width="10" height="14" fill="#8fa0c0"/><rect x="934" y="104" width="14" height="10" fill="#8fa0c0"/><rect x="1072" y="104" width="14" height="10" fill="#8fa0c0"/><rect x="1005" y="54" width="10" height="14" fill="#8fa0c0"/><rect x="1005" y="192" width="10" height="14" fill="#8fa0c0"/><rect x="934" y="125" width="14" height="10" fill="#8fa0c0"/><rect x="1072" y="125" width="14" height="10" fill="#8fa0c0"/><rect x="1025" y="54" width="10" height="14" fill="#8fa0c0"/><rect x="1025" y="192" width="10" height="14" fill="#8fa0c0"/><rect x="934" y="145" width="14" height="10" fill="#8fa0c0"/><rect x="1072" y="145" width="14" height="10" fill="#8fa0c0"/><rect x="1046" y="54" width="10" height="14" fill="#8fa0c0"/><rect x="1046" y="192" width="10" height="14" fill="#8fa0c0"/><rect x="934" y="166" width="14" height="10" fill="#8fa0c0"/><rect x="1072" y="166" width="14" height="10" fill="#8fa0c0"/>
+    <rect x="948" y="68" width="124" height="124" rx="10" fill="#16203a" stroke="#3a4c78" stroke-width="2"/>
+    <circle cx="962" cy="82" r="5" fill="#22d3ee"/>
+    <text x="1010" y="136" text-anchor="middle" fill="#7c8bab" font-family="Consolas, Menlo, monospace" font-size="15">XC7A35T</text>
+    <text x="1010" y="156" text-anchor="middle" fill="#22d3ee" font-family="Consolas, Menlo, monospace" font-size="11">0.29 W</text>
+    <text x="64" y="104" fill="#ecf4ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700">Raj Mali</text>
+    <rect x="66" y="132" width="96" height="6" rx="3" fill="#22d3ee"/>
+    <text x="64" y="176" fill="#a5b4cf" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24">FPGA &amp; VLSI · Hardware for low-power AI · Neuromorphic computing</text>
+    <text x="64" y="210" fill="#7c8bab" font-family="Consolas, Menlo, monospace" font-size="17">// RTL that matches the golden model bit for bit</text>
+  </g>
+</svg>
